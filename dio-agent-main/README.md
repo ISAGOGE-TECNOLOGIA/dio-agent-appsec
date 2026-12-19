@@ -59,20 +59,23 @@ Validação do app.py corrigido:
 Confirmou o uso de placeholders (?), testou entrada com aspas (tratada literalmente) e listou riscos residuais: app_vulneravel.py mantido como exemplo de laboratório, senha em texto simples e banco em memória recriado a cada chamada.
 
 ## 📸 Evidências
+0. Hermes Agente
+https://github.com/ISAGOGE-TECNOLOGIA/dio-agent-appsec/blob/main/dio-agent-main/docs/00-hermes_agent.png  
+
 1. Skill carregada e habilitada  
-https://docs/01-skills-list.png
+https://github.com/ISAGOGE-TECNOLOGIA/dio-agent-appsec/blob/main/dio-agent-main/docs/01-skills-list.png
 
 2. Agente pergunta o contexto antes de sugerir comandos  
-https://docs/02-pergunta-contexto-servidor.png
+https://github.com/ISAGOGE-TECNOLOGIA/dio-agent-appsec/blob/main/dio-agent-main/docs/02-pergunta-contexto-servidor.png
 
 3. Recomendação contextualizada (túnel SSH + UFW)  
-https://docs/03-recomendacao-servidor-ubuntu.png
+https://github.com/ISAGOGE-TECNOLOGIA/dio-agent-appsec/blob/main/dio-agent-main/docs/03-recomendacao-servidor-ubuntu.png
 
 4. Análise estruturada do SQL Injection  
-https://docs/04-analise-app-py-estruturada.png
+https://github.com/ISAGOGE-TECNOLOGIA/dio-agent-appsec/blob/main/dio-agent-main/docs/04-analise-app-py-estruturada.png
 
 5. Validação da mitigação e riscos residuais  
-https://docs/05-validacao-correcao-sqli.png
+https://github.com/ISAGOGE-TECNOLOGIA/dio-agent-appsec/blob/main/dio-agent-main/docs/05-validacao-correcao-sqli.png
 
 ## ⚠️ Aviso
 Todo o código e os cenários deste repositório são exclusivamente de laboratório, sem dados reais e sem exposição pública. A skill é defensiva e não contém payloads de ataque.
