@@ -59,7 +59,7 @@ Validação do app.py corrigido:
 Confirmou o uso de placeholders (?), testou entrada com aspas (tratada literalmente) e listou riscos residuais: app_vulneravel.py mantido como exemplo de laboratório, senha em texto simples e banco em memória recriado a cada chamada.
 
 ## 📸 Evidências
-0. Hermes Agente
+0. Hermes Agente  
 https://github.com/ISAGOGE-TECNOLOGIA/dio-agent-appsec/blob/main/dio-agent-main/docs/00-hermes_agent.png  
 
 1. Skill carregada e habilitada  
